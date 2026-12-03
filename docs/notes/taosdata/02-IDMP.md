@@ -20,6 +20,14 @@ locale: 'zh-CN', // 设置为中文
 
 ## 2. backend
 
+- 直接打包后端跑
+```bash
+$ mvnd -T 1C clean package -Drevision=2.0.2.9
+# cd tda-server
+$ java -jar -Dquarkus.profile=local -Drevision=2.0.2.9 target/quarkus-app/quarkus-run.jar
+```
+
+
 - `mvn -T 1C clean package -Dskip.tests=true -Drevision=1.0.10.1`
 - 开启 h2
 - 启动项目

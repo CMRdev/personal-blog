@@ -6,6 +6,7 @@
 - [Git 常用操作](/notes/taosdata/03-Git.md)
 - [在 gitlab 和 github 同时开发](/notes/taosdata/03-Git-gitlab+github.md)
 - [docker](/notes/taosdata/03-Docker.md)
+- [本地替换 Docker 后端](/notes/taosdata/03-replace-backend.md)
 - [工具安装与配置](/notes/taosdata/03-Tools.md)
 - [mac 上的快捷键+命令](/notes/taosdata/03-Shortcut.md)
 - [vue3](/notes/taosdata/04-Vue.md)
